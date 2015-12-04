@@ -1,0 +1,1 @@
+The perfect leisure and [entertainment mobile POS](https://www.epaisa.com/leisure-entertainment/) system for your business. Sell tickets, manage your garage sale, inventory & take payments anywhere.
