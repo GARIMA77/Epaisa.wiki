@@ -1,0 +1,1 @@
+Make it easier to sell in-store or on-the-go with ePaisa [Retail Pos](https://www.epaisa.com/retail/) package. Retail store software & hardware with all the features you need.
