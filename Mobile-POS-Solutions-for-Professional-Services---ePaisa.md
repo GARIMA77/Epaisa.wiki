@@ -1,0 +1,1 @@
+ePaisa mPOS is the perfect [mobile POS solution for professional services](https://www.epaisa.com/professional-services/). Start accepting card payments on smartphones or tablets.
