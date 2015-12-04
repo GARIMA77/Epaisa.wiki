@@ -1,0 +1,1 @@
+ePaisa [mobile POS for logistics](https://www.epaisa.com/logistics/) is designed to accept card payments on delivery. Get the free mPOS app today.
