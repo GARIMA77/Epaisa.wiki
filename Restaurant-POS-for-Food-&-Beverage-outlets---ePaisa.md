@@ -1,0 +1,1 @@
+The ideal [Restaurant POS System](https://www.epaisa.com/food-beverage/) that manages inventory, provides payment solutions and monitors sales for hotels, quick service, bakeries, bars and café shops.
