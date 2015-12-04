@@ -1,0 +1,1 @@
+Get your own mPOS acquiring for card payments, decide your own MDR to charge your merchant customers, and earn for every card swipe.[Mobile POS solutions in Business Banking](https://www.epaisa.com/banks/) by ePaisa
