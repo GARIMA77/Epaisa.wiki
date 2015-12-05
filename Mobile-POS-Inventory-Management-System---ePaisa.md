@@ -1,0 +1,1 @@
+Manage inventory faster with ePaisa [mobile POS ](https://www.epaisa.com/inventory/)– free. Setup in minutes, get daily stock alerts, pricing and quantity and save countless hours.
