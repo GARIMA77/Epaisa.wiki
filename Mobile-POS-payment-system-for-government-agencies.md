@@ -1,0 +1,1 @@
+Ideal [Mobile POS Systems For Government Agencies](https://www.epaisa.com/government/). ePaisa enables financial Transactions through Credit And Debit Card
