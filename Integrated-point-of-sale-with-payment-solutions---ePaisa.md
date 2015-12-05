@@ -1,0 +1,1 @@
+ePaisa [Point of sale](https://www.epaisa.com/point-of-sale/) is designed to grow with you. Manage orders, accept payments, get fast deposits, run analytics, and get all the tools you need.
